@@ -6,8 +6,7 @@
   "publisher": "chaliidesigns",
   "icon": "images/icon.png",
   "author": {
-    "name": "Jackson Makinda",
-    "email": "hello@makinda.dev"
+    "name": "Chalii Designs"
   },
   "license": "MIT",
   "homepage": "https://github.com/chaliidesigns/chalii-themes#readme",
@@ -16,8 +15,7 @@
     "url": "https://github.com/chaliidesigns/chalii-themes"
   },
   "bugs": {
-    "url": "https://github.com/chaliidesigns/chalii-themes/issues",
-    "email": "hello@makinda.dev"
+    "url": "https://github.com/chaliidesigns/chalii-themes/issues"
   },
   "keywords": [
     "theme",
@@ -31,7 +29,6 @@
     "chalii dark",
     "chalii themes",
     "chaliidesigns",
-    "jackson makinda",
     "color theme",
     "syntax highlighting",
     "editor theme"

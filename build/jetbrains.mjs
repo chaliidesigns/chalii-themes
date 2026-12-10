@@ -35,7 +35,7 @@ function buildThemeJson(variant, c) {
     return {
         name: `Chalii ${isDark ? "Dark" : "Light"}`,
         dark: isDark,
-        author: "Jackson Makinda",
+        author: "Chalii Designs",
         editorScheme: `/themes/chalii-${variant}.icls`,
         colors: {
             // Named palette references usable from the `ui` map below via "namedKey".

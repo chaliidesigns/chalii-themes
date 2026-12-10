@@ -211,7 +211,7 @@ function build(variant) {
 
     return `;;; ${themeName}-theme.el --- ${label} theme  -*- lexical-binding: t; -*-
 ;;
-;; Author: Jackson Makinda
+;; Author: Chalii Designs
 ;; URL: https://github.com/chaliidesigns/chalii-themes
 ;; Generated from source/palette.json. Do not edit by hand.
 ;;

@@ -84,7 +84,7 @@ function build(variant) {
     <key>SchemeVersion</key>
     <integer>2</integer>
     <key>Author</key>
-    <string>Jackson Makinda</string>
+    <string>Chalii Designs</string>
 ${colors.map(([k, v]) => colorEntry(k, v)).join("\n")}
 </dict>
 </plist>

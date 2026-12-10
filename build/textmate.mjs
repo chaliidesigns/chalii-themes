@@ -119,7 +119,7 @@ function build(variant) {
     <key>uuid</key>
     <string>${randomUUID().toUpperCase()}</string>
     <key>author</key>
-    <string>Jackson Makinda</string>
+    <string>Chalii Designs</string>
     <key>colorSpaceName</key>
     <string>sRGB</string>
     <key>semanticClass</key>

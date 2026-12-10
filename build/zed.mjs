@@ -262,7 +262,7 @@ function buildFamily() {
     return {
         $schema: "https://zed.dev/schema/themes/v0.2.0.json",
         name: "Chalii Themes",
-        author: "Jackson Makinda",
+        author: "Chalii Designs",
         themes: VARIANTS.map(buildVariant),
     };
 }
@@ -275,7 +275,7 @@ name = "Chalii Themes"
 description = "Premium light and dark themes for Zed with warm orange accents and excellent readability."
 version = "1.0.0"
 schema_version = 1
-authors = ["Jackson Makinda <hello@makinda.dev>"]
+authors = ["Chalii Designs"]
 repository = "https://github.com/chaliidesigns/chalii-themes"
 `;
 }

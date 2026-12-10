@@ -24,7 +24,7 @@ function build(variant) {
 
     return `/**
  * @name Chalii ${isDark ? "Dark" : "Light"}
- * @author Jackson Makinda
+ * @author Chalii Designs
  * @version ${palette.version || "1.0.1"}
  * @description ${label} \u2014 premium ${variant} Discord theme with warm orange accents.
  * @source https://github.com/chaliidesigns/chalii-themes
