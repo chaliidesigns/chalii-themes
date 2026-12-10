@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to the "Chalii Themes" extension (formerly Makinda Themes) will be documented in this file.
+All notable changes to the "Chalii Themes" extension will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
@@ -10,13 +10,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - Shorter Marketplace description.
 - Moved to the new **`chaliidesigns`** Marketplace and Open VSX publisher. The extension ID is now `chaliidesigns.chalii-themes`. If you installed `makindajack.chalii-themes` or `makindajack.makinda-themes`, install the new one and uninstall the old one.
-- Rebranded from **Makinda Themes** to **Chalii Themes**: display names, theme/scheme names, file names and package identifiers now use "Chalii". Entries below this one keep the historical names.
+- Rebranded to **Chalii Themes**: display names, theme/scheme names, file names and package identifiers now use "Chalii". Older entries may mention the previous extension IDs.
 
 ## [1.1.0] - 2026-05-06
 
 ### Changed
 
-- **Palette realigned to the Makinda design system** ([source/design-tokens.json](source/design-tokens.json)). Brand orange is now anchored to Primary 500/600/700 (`#ff711a` / `#e65800` / `#b34400`), purple to Secondary 400–600 (`#a26ee2` / `#853fd9` / `#6b26c0`), and the entire neutral ramp moves to zinc (`#fafafa` → `#09090b`). Success/Error scales adopt emerald/rose from the design system. Result: cleaner hierarchy, slightly higher contrast across the board (light keyword 5.18 → 5.61, light type 5.70 → 7.88, dark keyword 6.76 → 7.01).
+- **Palette realigned to the Chalii design system** ([source/design-tokens.json](source/design-tokens.json)). Brand orange is now anchored to Primary 500/600/700 (`#ff711a` / `#e65800` / `#b34400`), purple to Secondary 400–600 (`#a26ee2` / `#853fd9` / `#6b26c0`), and the entire neutral ramp moves to zinc (`#fafafa` → `#09090b`). Success/Error scales adopt emerald/rose from the design system. Result: cleaner hierarchy, slightly higher contrast across the board (light keyword 5.18 → 5.61, light type 5.70 → 7.88, dark keyword 6.76 → 7.01).
 - **UX/UI polish pass.** Dark `tab.activeBorder` no longer floats off the editor background; light `editor.selectionBackground` switched to a low-alpha brand tint so selection is visible on white; light `editor.lineHighlightBackground` darkened one step; light explorer focus tinted with brand peach; dark `editorIndentGuide.background1` alpha doubled; minimap-modified marker now matches `gitDecoration` amber on both variants.
 - **Accessibility.** Dark `button.foreground` / `badge.foreground` / orange `statusBarItem` chips now use dark text instead of white — button-on-brand contrast moves from 2.75 : 1 to 7.01 : 1 (clean AA). Light `gitDecoration.*` foregrounds bumped to 700 shades (`#047857` / `#b45309` / `#be123c`) so file-tree status colors pass AA on the light sidebar. The contrast audit now reports zero advisory shortfalls.
 - Marketplace `galleryBanner.color` now uses brand-tinted dark `#271002` (Primary 950) instead of the flat editor background.
@@ -63,19 +63,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- **Combined Light + Dark into a single extension** ("Makinda Themes"). Users now get both variants in one install.
+- **Combined Light + Dark into a single extension** ("Chalii Themes"). Users now get both variants in one install.
 - Renamed extension from `makinda-light` to `makinda-themes`.
 - Updated Marketplace gallery banner to dark for better visibility.
 
 ### Added
 
-- Bundled Makinda Dark theme (previously published as the standalone `makindajack.makinda-dark` extension, now deprecated).
+- Bundled Chalii Dark theme (previously published as the standalone `makindajack.makinda-dark` extension, now deprecated).
 
 ### Migration
 
 - If you previously installed `makindajack.makinda-dark`, you can uninstall it — both themes are now provided by `makindajack.makinda-themes`.
 
-## [1.0.0] - 2026-03-27 (Makinda Light)
+## [1.0.0] - 2026-03-27 (Chalii Light)
 
 ### Added
 
@@ -123,7 +123,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Initial release of Makinda Light theme
+- Initial release of Chalii Light theme
 
 ---
 
@@ -134,11 +134,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-## Makinda Dark — historical changelog
+## Chalii Dark — historical changelog
 
 Below is the changelog of the previously separate `makindajack.makinda-dark` extension, preserved here for reference.
 
-### [1.0.0] - 2026-03-27 (Makinda Dark)
+### [1.0.0] - 2026-03-27 (Chalii Dark)
 
 #### Added
 
@@ -163,6 +163,6 @@ Below is the changelog of the previously separate `makindajack.makinda-dark` ext
 - Terminal ANSI colors for better readability
 - Git decoration colors for better visibility
 
-### [0.2.6] - Previous Release (Makinda Dark)
+### [0.2.6] - Previous Release (Chalii Dark)
 
-### [0.2.0] - Early Development (Makinda Dark)
+### [0.2.0] - Early Development (Chalii Dark)

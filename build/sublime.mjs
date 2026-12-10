@@ -25,7 +25,7 @@ function build(variant) {
 
     return {
         name: label,
-        author: "Jackson Makinda",
+        author: "Chalii Designs",
         variables: {
             brand: c("brand.primary"),
             brandHover: c("brand.primaryHover"),

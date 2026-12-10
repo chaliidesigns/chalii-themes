@@ -19,7 +19,7 @@ This guide covers all methods for installing the Chalii Themes extension.
 
 3. **Search for Theme**
    - Type `Chalii Themes` in the search box
-   - Look for the extension by **Jackson Makinda**
+   - Look for the extension by **Chalii Designs**
 
 4. **Install**
    - Click the **Install** button
@@ -233,4 +233,3 @@ code --uninstall-extension chaliidesigns.chalii-themes
 ## Getting Help
 
 - [GitHub Issues](https://github.com/chaliidesigns/chalii-themes/issues)
-- [Email Support](mailto:hello@makinda.dev)

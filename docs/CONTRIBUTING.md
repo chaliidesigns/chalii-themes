@@ -119,4 +119,4 @@ Before submitting a PR:
 
 ## Questions?
 
-Feel free to open an issue or reach out to [Jackson Makinda](https://github.com/chaliiwaui).
+Feel free to open an issue or reach out to [Chalii Designs](https://github.com/chaliidesigns).

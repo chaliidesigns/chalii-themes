@@ -123,7 +123,7 @@ function build(variant) {
 const extension = {
     identifier: "com.makindajack.chalii",
     name: "Chalii Themes",
-    organization: "Jackson Makinda",
+    organization: "Chalii Designs",
     description: "Premium Light + Dark themes with warm orange accents.",
     version: palette.version || "1.0.1",
     categories: ["themes"],

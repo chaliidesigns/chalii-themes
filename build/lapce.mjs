@@ -225,7 +225,7 @@ function build(variant) {
         ``,
         `[theme]`,
         `name = ${tomlEsc(themeName)}`,
-        `author = "Jackson Makinda"`,
+        `author = "Chalii Designs"`,
         `version = "1.0"`,
         `mode = ${tomlEsc(isDark ? "dark" : "light")}`,
         ``,
