@@ -51,7 +51,7 @@ Generate each token once, then store in your password manager. **Never commit a 
 3. Name `vsce-publish-chalii-themes`, **Organization: All accessible organizations**, expiration 1 year.
 4. **Custom defined** scopes → **Marketplace → Manage**.
 5. Create. Copy once.
-6. Verify the publisher exists at <https://marketplace.visualstudio.com/chaliidesigns>.
+6. Verify the publisher exists at <https://marketplace.visualstudio.com/manage/publishers/chaliidesigns>.
 
 #### `OVSX_PAT` — Open VSX
 
@@ -78,7 +78,7 @@ Submit each PR once. After it merges, future versions are picked up automaticall
 These are out of scope for the automated runbook below. Each is a manual web flow:
 
 - **BetterDiscord** — upload `ports/discord/Chalii Light.theme.css` and `Chalii Dark.theme.css` at <https://betterdiscord.app/developers>.
-- **Visual Studio (full)** — upload at <https://marketplace.visualstudio.com/chaliidesigns>. Note: full VS doesn't natively consume VS Code-style themes; ship `ports/visual-studio/*.vssettings` as a downloadable asset.
+- **Visual Studio (full)** — upload at <https://marketplace.visualstudio.com/manage/publishers/chaliidesigns>. Note: full VS doesn't natively consume VS Code-style themes; ship `ports/visual-studio/*.vssettings` as a downloadable asset.
 - **Eclipse Marketplace** — listing form at <https://marketplace.eclipse.org/user/login>.
 - **Nova Extensions** — `cd ports/nova/Chalii.novaextension && nova extension publish` (requires Nova app + Panic ID).
 
