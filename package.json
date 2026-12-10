@@ -1,8 +1,8 @@
 {
   "name": "chalii-themes",
   "displayName": "Chalii Themes",
-  "description": "Premium light and dark themes for VS Code with warm orange accents and excellent readability",
-  "version": "1.1.0",
+  "description": "Warm light and dark themes with orange accents and WCAG AA contrast",
+  "version": "1.1.1",
   "publisher": "chaliidesigns",
   "icon": "images/icon.png",
   "author": {
