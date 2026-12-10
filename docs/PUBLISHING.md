@@ -46,17 +46,17 @@ Generate each token once, then store in your password manager. **Never commit a 
 
 #### `VSCE_PAT` — VS Code Marketplace
 
-1. <https://dev.azure.com> → sign in with the Microsoft account that owns the `makindajack` Marketplace publisher.
+1. <https://dev.azure.com> → sign in with the Microsoft account that owns the `chaliidesigns` Marketplace publisher.
 2. Avatar → **Personal access tokens** → **+ New Token**.
 3. Name `vsce-publish-chalii-themes`, **Organization: All accessible organizations**, expiration 1 year.
 4. **Custom defined** scopes → **Marketplace → Manage**.
 5. Create. Copy once.
-6. Verify the publisher exists at <https://marketplace.visualstudio.com/manage/publishers/makindajack>.
+6. Verify the publisher exists at <https://marketplace.visualstudio.com/chaliidesigns>.
 
 #### `OVSX_PAT` — Open VSX
 
-1. <https://open-vsx.org> → sign in with GitHub (`makindajack`).
-2. Avatar → **Settings → Namespaces** → claim `makindajack`.
+1. <https://open-vsx.org> → sign in with GitHub (`chaliiwaui`).
+2. Avatar → **Settings → Namespaces** → claim `chaliidesigns`.
 3. **Settings → Access Tokens** → **Generate New Token** → copy once.
 
 #### `JETBRAINS_PUBLISH_TOKEN` — JetBrains Marketplace
@@ -78,7 +78,7 @@ Submit each PR once. After it merges, future versions are picked up automaticall
 These are out of scope for the automated runbook below. Each is a manual web flow:
 
 - **BetterDiscord** — upload `ports/discord/Chalii Light.theme.css` and `Chalii Dark.theme.css` at <https://betterdiscord.app/developers>.
-- **Visual Studio (full)** — upload at <https://marketplace.visualstudio.com/manage/publishers/makindajack>. Note: full VS doesn't natively consume VS Code-style themes; ship `ports/visual-studio/*.vssettings` as a downloadable asset.
+- **Visual Studio (full)** — upload at <https://marketplace.visualstudio.com/chaliidesigns>. Note: full VS doesn't natively consume VS Code-style themes; ship `ports/visual-studio/*.vssettings` as a downloadable asset.
 - **Eclipse Marketplace** — listing form at <https://marketplace.eclipse.org/user/login>.
 - **Nova Extensions** — `cd ports/nova/Chalii.novaextension && nova extension publish` (requires Nova app + Panic ID).
 
@@ -248,12 +248,12 @@ Tier 2 marketplaces auto-pick-up new tags from the standalone repos **after** th
   git fetch && git checkout v$NEW
   cd ../..
   sed -i '' "/^\[chalii-themes\]/,/^$/ s/version = \"[0-9.]*\"/version = \"$NEW\"/" extensions.toml
-  git -c user.email=22730819+makindajack@users.noreply.github.com \
-      -c user.name=makindajack \
+  git -c user.email=22730819+chaliiwaui@users.noreply.github.com \
+      -c user.name=chaliiwaui \
       commit -am "Bump chalii-themes to $NEW"
   git push -u origin bump-chalii-$NEW
   gh pr create --repo zed-industries/extensions \
-    --base main --head makindajack:bump-chalii-$NEW \
+    --base main --head chaliiwaui:bump-chalii-$NEW \
     --title "Bump chalii-themes to $NEW" \
     --body "Bumps the submodule pointer and \`version\` in \`extensions.toml\`."
   ```
@@ -264,7 +264,7 @@ Reupload the relevant artifacts to the web portals listed in [§ One-time setup 
 
 ### 11. Post-release verification
 
-- [ ] <https://marketplace.visualstudio.com/items?itemName=makindajack.chalii-themes> shows `$NEW` (cache can take ~5 min)
+- [ ] <https://marketplace.visualstudio.com/items?itemName=chaliidesigns.chalii-themes> shows `$NEW` (cache can take ~5 min)
 - [ ] <https://open-vsx.org/extension/chaliidesigns/chalii-themes> shows `$NEW`
 - [ ] <https://plugins.jetbrains.com/plugin/me> JetBrains listing shows `$NEW` (after moderation)
 - [ ] [GitHub release](https://github.com/chaliidesigns/chalii-themes/releases) page shows `$NEW` with both artifacts attached
@@ -297,7 +297,7 @@ Your PAT's organization scope is wrong. Re-create at <https://dev.azure.com> wit
 
 ### `ovsx publish` says "namespace not owned"
 
-You haven't claimed the `makindajack` namespace at <https://open-vsx.org/user-settings/namespaces>.
+You haven't claimed the `chaliidesigns` namespace at <https://open-vsx.org/user-settings/namespaces>.
 
 ### `gradle publishPlugin` says `404 Not Found`
 
@@ -308,8 +308,8 @@ The plugin listing doesn't exist yet on JetBrains Marketplace. Do the one-time m
 Your commit's `git config user.email` isn't on file at <https://github.com/settings/emails>. Re-author with your GitHub noreply email:
 
 ```bash
-git -c user.email=22730819+makindajack@users.noreply.github.com \
-    -c user.name=makindajack \
+git -c user.email=22730819+chaliiwaui@users.noreply.github.com \
+    -c user.name=chaliiwaui \
     commit --amend --reset-author --no-edit
 git push -f
 ```
@@ -333,10 +333,10 @@ Package Control polls tags every few hours. Confirm your new tag exists at <http
 npx --yes @vscode/vsce ls
 
 # Show extension info on the Marketplace
-npx --yes @vscode/vsce show makindajack.chalii-themes
+npx --yes @vscode/vsce show chaliidesigns.chalii-themes
 
 # Open every marketplace listing in a browser
-open https://marketplace.visualstudio.com/items?itemName=makindajack.chalii-themes
+open https://marketplace.visualstudio.com/items?itemName=chaliidesigns.chalii-themes
 open https://open-vsx.org/extension/chaliidesigns/chalii-themes
 open https://plugins.jetbrains.com/plugin/me
 open https://packagecontrol.io/packages/Chalii%20Themes

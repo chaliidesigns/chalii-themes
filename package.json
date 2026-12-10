@@ -3,7 +3,7 @@
   "displayName": "Chalii Themes",
   "description": "Premium light and dark themes for VS Code with warm orange accents and excellent readability",
   "version": "1.1.0",
-  "publisher": "makindajack",
+  "publisher": "chaliidesigns",
   "icon": "images/icon.png",
   "author": {
     "name": "Jackson Makinda",
@@ -30,7 +30,7 @@
     "chalii light",
     "chalii dark",
     "chalii themes",
-    "makindajack",
+    "chaliidesigns",
     "jackson makinda",
     "color theme",
     "syntax highlighting",

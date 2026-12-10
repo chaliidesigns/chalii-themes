@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Changed
+- Moved to the new **`chaliidesigns`** Marketplace and Open VSX publisher. The extension ID is now `chaliidesigns.chalii-themes`. If you installed `makindajack.chalii-themes` or `makindajack.makinda-themes`, install the new one and uninstall the old one.
 - Rebranded from **Makinda Themes** to **Chalii Themes**: display names, theme/scheme names, file names and package identifiers now use "Chalii". Entries below this one keep the historical names.
 
 ## [1.1.0] - 2026-05-06
