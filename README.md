@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://marketplace.visualstudio.com/items?itemName=makindajack.chalii-themes">🛒 Marketplace</a> •
+  <a href="https://marketplace.visualstudio.com/items?itemName=chaliidesigns.chalii-themes">🛒 Marketplace</a> •
   <a href="#-features">✨ Features</a> •
   <a href="#-quick-start">🚀 Quick Start</a> •
   <a href="#-compatible-editors">🧩 Compatible Editors</a> •
@@ -20,14 +20,14 @@
 </p>
 
 <p align="center">
-  <a href="https://marketplace.visualstudio.com/items?itemName=makindajack.chalii-themes">
-    <img alt="Version" src="https://vsmarketplacebadges.dev/version-short/makindajack.chalii-themes.svg?style=for-the-badge&labelColor=0e0e0f&color=f05106">
+  <a href="https://marketplace.visualstudio.com/items?itemName=chaliidesigns.chalii-themes">
+    <img alt="Version" src="https://vsmarketplacebadges.dev/version-short/chaliidesigns.chalii-themes.svg?style=for-the-badge&labelColor=0e0e0f&color=f05106">
   </a>
-  <a href="https://marketplace.visualstudio.com/items?itemName=makindajack.chalii-themes">
-    <img alt="Installs" src="https://vsmarketplacebadges.dev/installs-short/makindajack.chalii-themes.svg?style=for-the-badge&labelColor=0e0e0f&color=f05106">
+  <a href="https://marketplace.visualstudio.com/items?itemName=chaliidesigns.chalii-themes">
+    <img alt="Installs" src="https://vsmarketplacebadges.dev/installs-short/chaliidesigns.chalii-themes.svg?style=for-the-badge&labelColor=0e0e0f&color=f05106">
   </a>
-  <a href="https://marketplace.visualstudio.com/items?itemName=makindajack.chalii-themes">
-    <img alt="Rating" src="https://vsmarketplacebadges.dev/rating-short/makindajack.chalii-themes.svg?style=for-the-badge&labelColor=0e0e0f&color=f05106">
+  <a href="https://marketplace.visualstudio.com/items?itemName=chaliidesigns.chalii-themes">
+    <img alt="Rating" src="https://vsmarketplacebadges.dev/rating-short/chaliidesigns.chalii-themes.svg?style=for-the-badge&labelColor=0e0e0f&color=f05106">
   </a>
 </p>
 
@@ -81,7 +81,7 @@ This extension ships **two** complementary themes:
 ### From the command line
 
 ```bash
-code --install-extension makindajack.chalii-themes
+code --install-extension chaliidesigns.chalii-themes
 ```
 
 ### Manual installation
@@ -125,10 +125,10 @@ Chalii is generated from a single `source/palette.json` and ports to every major
 
 | Editor                     | Format                  | Install                                                   |
 | -------------------------- | ----------------------- | --------------------------------------------------------- |
-| **VS Code**                | `*.color-theme.json`    | `code --install-extension makindajack.chalii-themes`     |
-| **Cursor**                 | (VS Code theme)         | `cursor --install-extension makindajack.chalii-themes`   |
-| **Windsurf**               | (Open VSX)              | `windsurf --install-extension makindajack.chalii-themes` |
-| **VSCodium / code-server** | (Open VSX)              | `codium --install-extension makindajack.chalii-themes`   |
+| **VS Code**                | `*.color-theme.json`    | `code --install-extension chaliidesigns.chalii-themes`     |
+| **Cursor**                 | (VS Code theme)         | `cursor --install-extension chaliidesigns.chalii-themes`   |
+| **Windsurf**               | (Open VSX)              | `windsurf --install-extension chaliidesigns.chalii-themes` |
+| **VSCodium / code-server** | (Open VSX)              | `codium --install-extension chaliidesigns.chalii-themes`   |
 | **JetBrains IDEs**         | `.icls` + `.theme.json` | [ports/jetbrains/](ports/jetbrains/)                      |
 | **Sublime Text**           | `.sublime-color-scheme` | [ports/sublime/](ports/sublime/) · [chalii-sublime](https://github.com/chaliidesigns/chalii-sublime) |
 | **Zed**                    | Zed theme JSON          | [ports/zed/](ports/zed/) · [chalii-zed](https://github.com/chaliidesigns/chalii-zed) |
@@ -170,7 +170,7 @@ See [docs/INSTALLATION.md](docs/INSTALLATION.md) for editor-by-editor walkthroug
 
 ### Icon Themes
 
-Pair Chalii Themes with the companion **[Chalii Icons](https://marketplace.visualstudio.com/items?itemName=makindajack.chalii-icons)** pack - file and product icons colour-tuned to this palette:
+Pair Chalii Themes with the companion **[Chalii Icons](https://marketplace.visualstudio.com/items?itemName=chaliidesigns.chalii-icons)** pack - file and product icons colour-tuned to this palette:
 
 ```json
 {
@@ -289,10 +289,10 @@ See [docs/PUBLISHING.md](docs/PUBLISHING.md) for the full checklist.
 
 ## 🔄 Migrating from `chalii-dark`
 
-The standalone `makindajack.chalii-dark` extension is deprecated as of `1.0.1`. Both themes are now bundled in `makindajack.chalii-themes`.
+The standalone `makindajack.makinda-dark` extension is deprecated as of `1.0.1`. Both themes are now bundled in `chaliidesigns.chalii-themes`.
 
-1. Install `makindajack.chalii-themes`.
-2. Uninstall `makindajack.chalii-dark`.
+1. Install `chaliidesigns.chalii-themes`.
+2. Uninstall `makindajack.makinda-dark`.
 3. Open the Color Theme picker and re-select **Chalii Dark**.
 
 Your settings and theme preference will be preserved.
@@ -318,10 +318,10 @@ Contributions are welcome. Please read the [Contributing Guide](docs/CONTRIBUTIN
 
 **Chalii Designs** - design & engineering studio by Chalii wa UX/UI - [@chaliiwaui](https://github.com/chaliiwaui)
 
-- 📧 Email: me@makindajackson.com
-- 💼 LinkedIn: [Jackson Makinda](https://linkedin.com/in/makindajack)
-- 🎨 Dribbble: [@makindajack](https://dribbble.com/makindajack)
-- 🐦 Twitter: [@makindajack](https://twitter.com/makindajack)
+- 📧 Email: me@chaliidesigns.com
+- 💼 LinkedIn: [Jackson Makinda](https://linkedin.com/in/chaliidesigns)
+- 🎨 Dribbble: [@chaliidesigns](https://dribbble.com/chaliidesigns)
+- 🐦 X: [@chaliidesigns](https://x.com/chaliidesigns)
 
 ---
 

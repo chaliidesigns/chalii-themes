@@ -122,7 +122,7 @@ func main() {
 ## Install
 
 \`\`\`bash
-code --install-extension makindajack.chalii-themes
+code --install-extension chaliidesigns.chalii-themes
 \`\`\`
 
 - Works in VS Code, Cursor, Windsurf
@@ -141,7 +141,7 @@ code --install-extension makindajack.chalii-themes
     "name": "chalii-themes",
     "displayName": "Chalii Themes",
     "version": "1.0.1",
-    "publisher": "makindajack",
+    "publisher": "chaliidesigns",
     "engines": { "vscode": "^1.74.0" },
     "categories": ["Themes"],
     "contributes": {

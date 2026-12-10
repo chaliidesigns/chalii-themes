@@ -32,7 +32,7 @@ This guide covers all methods for installing the Chalii Themes extension.
 ### Method 2: Quick Open
 
 1. Press `Ctrl+P` (Windows/Linux) or `Cmd+P` (macOS)
-2. Paste: `ext install makindajack.chalii-themes`
+2. Paste: `ext install chaliidesigns.chalii-themes`
 3. Press Enter
 
 ### Method 3: VSIX File
@@ -73,13 +73,13 @@ Chalii Themes is a standard VS Code color-theme extension, so it runs in every e
 Cursor reuses the VS Code extension API and ships its own copy of the Marketplace, so the extension installs the same way as in VS Code.
 
 1. Open Cursor → **Extensions** (`⌘⇧X` / `Ctrl+Shift+X`).
-2. Search `Chalii Themes` (publisher: `makindajack`).
+2. Search `Chalii Themes` (publisher: `chaliidesigns`).
 3. Click **Install** → then `⌘K ⌘T` / `Ctrl+K Ctrl+T` and choose **Chalii Light** or **Chalii Dark**.
 
 If your Cursor build is pinned to Open VSX instead of the VS Code Marketplace, install with:
 
 ```bash
-cursor --install-extension makindajack.chalii-themes
+cursor --install-extension chaliidesigns.chalii-themes
 ```
 
 ### Windsurf (Codeium)
@@ -87,13 +87,13 @@ cursor --install-extension makindajack.chalii-themes
 Windsurf ships with the Open VSX marketplace by default.
 
 1. Open Windsurf → **Extensions**.
-2. Search `Chalii Themes` (publisher: `makindajack`) — the listing comes from <https://open-vsx.org/extension/chaliidesigns/chalii-themes>.
+2. Search `Chalii Themes` (publisher: `chaliidesigns`) — the listing comes from <https://open-vsx.org/extension/chaliidesigns/chalii-themes>.
 3. Install, then activate the theme exactly as in VS Code.
 
 CLI alternative:
 
 ```bash
-windsurf --install-extension makindajack.chalii-themes
+windsurf --install-extension chaliidesigns.chalii-themes
 ```
 
 ### VSCodium / code-server / Gitpod / other forks
@@ -101,7 +101,7 @@ windsurf --install-extension makindajack.chalii-themes
 Any fork that uses the Open VSX registry can install via Extensions search or:
 
 ```bash
-codium --install-extension makindajack.chalii-themes
+codium --install-extension chaliidesigns.chalii-themes
 # code-server: same flag, just substitute the binary
 ```
 
@@ -210,10 +210,10 @@ Add these to your `settings.json` for optimal experience:
 
    ```bash
    # Windows
-   rd /s /q %USERPROFILE%\.vscode\extensions\makindajack.chalii-themes-*
+   rd /s /q %USERPROFILE%\.vscode\extensions\chaliidesigns.chalii-themes-*
 
    # macOS/Linux
-   rm -rf ~/.vscode/extensions/makindajack.chalii-themes-*
+   rm -rf ~/.vscode/extensions/chaliidesigns.chalii-themes-*
    ```
 
 3. Reinstall the extension
@@ -227,7 +227,7 @@ Add these to your `settings.json` for optimal experience:
 Or via command line:
 
 ```bash
-code --uninstall-extension makindajack.chalii-themes
+code --uninstall-extension chaliidesigns.chalii-themes
 ```
 
 ## Getting Help

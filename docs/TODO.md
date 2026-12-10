@@ -45,11 +45,11 @@ Capture each at 1600×1000 with the same window chrome and font (Fira Code 14, l
 
 ### Marketplace migration (`chalii-dark` → `chalii-themes`)
 
-The Dark variant used to ship as the standalone extension `makindajack.chalii-dark`. Now that both variants live together in `makindajack.chalii-themes`, the old listing has to be retired. See [PUBLISHING.md → Migrating from `chalii-dark`](PUBLISHING.md#migrating-from-chalii-dark-one-time) for steps.
+The Dark variant used to ship as the standalone extension `makindajack.makinda-dark`. Now that both variants live together in `chaliidesigns.chalii-themes`, the old listing has to be retired. See [PUBLISHING.md → Migrating from `chalii-dark`](PUBLISHING.md#migrating-from-chalii-dark-one-time) for steps.
 
 - [x] Push a final `chalii-dark` patch release whose README points users to `chalii-themes` (optional but friendly)
-- [x] **Unpublish `makindajack.chalii-dark`** from the VS Code Marketplace (publisher portal)
-- [x] Confirm only `chalii-themes` is listed at <https://marketplace.visualstudio.com/publishers/makindajack>
+- [x] **Unpublish `makindajack.makinda-dark`** from the VS Code Marketplace (publisher portal)
+- [x] Confirm only `chalii-themes` is listed at <https://marketplace.visualstudio.com/publishers/chaliidesigns>
 - [x] Publish the latest `chalii-themes` (after build script lands) to VS Code Marketplace and Open VSX
 - [x] Update marketplace README screenshots to show both Light and Dark
 
